@@ -1,69 +1,68 @@
 # Retail Revenue & Profitability Insights | Power BI
 
+An interactive Power BI dashboard designed to analyze retail sales performance, profitability, customer purchasing patterns, and regional business trends.
+
+## Dashboard Preview
+
+### 1. Executive Summary
+
+![Executive Summary](Screenshots/Executive-Summary.png)
+
+### 2. Detailed Analysis
+
+![Detailed Analysis](Screenshots/Detailed-Analysis.png)
+
+---
+
 ## Project Overview
 
-This project focuses on analyzing retail sales performance and profitability using Microsoft Power BI. The dashboard provides insights into revenue, profit margins, customer purchasing patterns, product categories, payment methods, and regional performance.
-
-The objective is to transform retail sales data into meaningful business insights that support data-driven decision-making.
+This project focuses on analyzing retail sales performance and profitability using Microsoft Power BI. The dashboard transforms retail sales data into meaningful business insights through interactive visualizations, KPI monitoring, and detailed performance analysis.
 
 ## Business Problem
 
 Retail businesses generate large amounts of sales data, but analyzing this information manually can make it difficult to understand revenue performance, profitability, customer contribution, and regional trends.
 
-The key business problems addressed in this project include:
-
-- Understanding overall sales and profit performance.
-- Identifying high-performing and low-performing product categories.
-- Evaluating profitability across different states and regions.
-- Understanding customer purchasing and contribution patterns.
-- Monitoring monthly profit trends.
-- Making business performance information easier to interpret through interactive visualizations.
+Without a centralized reporting dashboard, identifying profitable products, monitoring monthly performance, and understanding customer purchasing behaviour can become time-consuming.
 
 ## Business Objectives
 
-- Analyze overall retail sales and profitability.
-- Evaluate state-wise sales performance.
-- Identify profitable product categories and sub-categories.
-- Understand customer-wise revenue contribution.
-- Analyze monthly profit trends.
-- Examine payment mode distribution.
-- Build an interactive dashboard for better business performance monitoring.
+- Monitor overall sales, profit, and profitability margins.
+- Identify top-performing states and customers.
+- Analyze product category and sub-category performance.
+- Understand customer preferences across different payment methods.
+- Track monthly profit trends and identify loss-making periods.
+- Provide an interactive dashboard for better business decision-making.
 
 ## Key Performance Indicators (KPIs)
 
-- Total Sales
-- Total Profit
-- Profit Margin (%)
-- Average Order Value (AOV)
+| KPI | Dashboard Value |
+|---|---:|
+| Total Sales | ₹438K |
+| Total Profit | ₹37K |
+| Profit Margin | 8.44% |
+| Average Order Value | ₹876 |
 
 ## Dashboard Analysis
 
-### 1. Executive Summary
+### Executive Summary
 
-- Overall sales and profit performance.
-- State-wise sales distribution.
-- Monthly profit trends.
-- Category-wise and payment-mode analysis.
-- Customer-wise sales and profit contribution.
-- Sub-category profitability.
+- **Sales Performance:** Total sales reached ₹438K, with an overall profit of ₹37K.
+- **Regional Performance:** Maharashtra generated the highest sales at approximately ₹102K, followed by Madhya Pradesh at ₹87K.
+- **Category Analysis:** Clothing contributed the largest share of quantity sold at 63%.
+- **Payment Preferences:** Cash on Delivery accounted for 44% of payment transactions, followed by UPI at 21%.
+- **Customer Analysis:** Devendra was the highest-selling customer among the top four customers.
+- **Monthly Profitability:** November recorded the highest monthly profit at approximately ₹10.3K, while May recorded the largest monthly loss.
 
-### 2. Detailed Analysis
+### Detailed Analysis
 
-- Order-level sales and profit details.
-- Customer and geographical information.
-- Product category and sub-category breakdown.
-- Interactive filters for detailed exploration.
+The detailed dashboard provides a deeper understanding of retail performance through:
 
-## AI-Assisted Development
-
-Generative AI tools were used to support the dashboard development process and improve workflow efficiency.
-
-- Used AI prompting to explore visualization approaches and dashboard layouts.
-- Leveraged AI assistance for DAX logic and troubleshooting.
-- Improved dashboard presentation and data storytelling through iterative prompting.
-- Used AI as a productivity tool while reviewing and validating the analytical output.
-
-**Note:** AI was used as an assistant during development, while the final dashboard structure, analysis, and validation remained part of the development process.
+- Sales and profit analysis across different dimensions.
+- State-wise and category-wise performance comparisons.
+- Customer contribution analysis.
+- Product sub-category profitability.
+- Monthly performance trends.
+- Interactive filtering for exploring business performance.
 
 ## Tools & Technologies
 
@@ -74,6 +73,17 @@ Generative AI tools were used to support the dashboard development process and i
 - Data Analysis
 - AI Prompting & Generative AI Tools
 - Business Intelligence
+
+## AI-Assisted Development
+
+Generative AI tools were used to support the dashboard development process and improve workflow efficiency.
+
+- Used AI prompting to explore visualization approaches and dashboard layouts.
+- Leveraged AI assistance for DAX logic and troubleshooting.
+- Improved dashboard presentation and data storytelling through iterative prompting.
+- Used AI as a productivity tool while reviewing and validating analytical outputs.
+
+**Note:** AI was used as an assistant during development, while the final dashboard structure, analysis, and validation remained part of the development process.
 
 ## Business Value & Key Outcomes
 
@@ -88,11 +98,40 @@ After developing this Power BI dashboard, the following outcomes were achieved:
 
 **Overall Impact:** Transformed retail sales data into an interactive business intelligence dashboard that makes performance monitoring and profitability analysis more accessible and supports data-driven decision-making.
 
+## Project Folder Structure
+
+```text
+retail-revenue-profitability-powerbi/
+│
+├── README.md
+│
+├── Retail Revenue & Profitability Insights.pbix
+│
+├── Screenshots/
+│   ├── Executive-Summary.png
+│   └── Detailed-Analysis.png
+│
+└── Report/
+    └── Retail-Revenue-Profitability-Report.pdf
+```
+
 ## Project Files
 
-- `Retail Revenue & Profitability Insights.pbix` – Power BI dashboard file.
-- `Screenshots/` – Dashboard screenshots.
+- **Power BI Dashboard:** Interactive `.pbix` report.
+- **Screenshots:** Executive Summary and Detailed Analysis dashboard previews.
+- **PDF Report:** Exported report containing both dashboard pages.
 
 ## Conclusion
 
-This project demonstrates how Power BI can be used to convert retail sales data into interactive dashboards, monitor key business KPIs, analyze profitability, and support data-driven business decisions.
+This project demonstrates how Microsoft Power BI can be used to convert retail sales data into interactive dashboards, monitor key business KPIs, analyze profitability, understand customer behaviour, and support data-driven business decisions.
+
+## Author
+
+**Deepak**
+
+Data Analyst | Power BI | SQL | Excel | Python
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/deepak-analyst-485b602a3/)
+- **GitHub:** [View my repositories](https://github.com/ankku-droid)
+
+Feel free to connect with me for collaboration and professional networking.
