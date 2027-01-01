@@ -6,11 +6,11 @@ An interactive Power BI dashboard designed to analyze retail sales performance, 
 
 ### 1. Executive Summary
 
-![Executive Summary](Screenshots/Executive-Summary.png)
+![Executive Summary](./-%20Executive-Summary.png)
 
 ### 2. Detailed Analysis
 
-![Detailed Analysis](Screenshots/Detailed-Analysis.png)
+![Detailed Analysis](./-%20Detailed-Analysis.png)
 
 ---
 
